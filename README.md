@@ -17,7 +17,7 @@ Fluss's `rbm64` Aggregation Merge Engine handles OR-ing the bitmaps at the stora
 
 ```shell
 curl -fL -o fluss-bitmap-udfs-1.0.0.jar \
-  https://github.com/Prajwal-banakar/fluss-bitmap-udfs/releases/download/v1.0.0/fluss-bitmap-udfs-1.0.0.jar
+  https://github.com/Prajwal-banakar/flink-roaringbitmap/releases/download/v1.0.0/fluss-bitmap-udfs-1.0.0.jar
 ```
 
 ### Register in Flink SQL
@@ -48,8 +48,8 @@ FROM user_profiles;
 Requirements: Java 11+, Maven 3.6+
 
 ```shell
-git clone https://github.com/Prajwal-banakar/fluss-bitmap-udfs.git
-cd fluss-bitmap-udfs
+git clone https://github.com/Prajwal-banakar/flink-roaringbitmap.git
+cd flink-roaringbitmap
 mvn clean package -DskipTests
 # JAR will be at target/fluss-bitmap-udfs-1.0.0.jar
 ```
